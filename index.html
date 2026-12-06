@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a101c">
 <title>Tayo Atoki · Cybersecurity Specialist and ISSO</title>
 <meta name="description" content="Tayo Atoki, Senior Cybersecurity Specialist and ISSO. Microsoft GCC High and CUI protection, incident response, security awareness training and ISSO work. CISSP, CRISC, CEH.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1f33'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23f2a541' text-anchor='middle'%3ETA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a101c'/%3E%3Ctext x='32' y='42' font-family='Inter,Arial,sans-serif' font-size='26' font-weight='700' fill='%233fb3ff' text-anchor='middle'%3ETA%3C/text%3E%3C/svg%3E">
 <link rel="canonical" href="https://tayoatoki.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Tayo Atoki · Senior Cybersecurity Specialist and ISSO">
@@ -15,28 +16,40 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<nav class="wrap nav">
+  <a class="mark" href="#top">Tayo Atoki</a>
+  <div class="links">
+    <a href="#security">Experience</a>
+    <a href="#skills">What I do</a>
+    <a href="honeypot.html">Lab</a>
+    <a href="#teach">Teaching</a>
+    <a href="#credentials">Credentials</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
 <header class="hero">
-  <nav class="wrap nav">
-    <a class="mark" href="#top">Tayo Atoki</a>
-    <div class="links">
-      <a href="#security">Experience</a>
-      <a href="#skills">What I do</a>
-      <a href="honeypot.html">Lab</a>
-      <a href="#teach">Teaching</a>
-      <a href="#credentials">Credentials</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </nav>
 
   <div class="wrap hero-body" id="top">
     <p class="kicker">Senior Cybersecurity Specialist and ISSO</p>
-    <h1>I secure sensitive systems, and the people who use them.</h1>
+    <h1>I secure sensitive systems, <span class="grad">and the people who use them.</span></h1>
     <p class="lead">Seven years in dedicated security roles. I help secure an engineering firm's 2,000+ devices, from endpoint protection to incident response. I also led its move to Microsoft GCC High to protect controlled unclassified information (CUI), run security awareness training, and serve as ISSO for air-gapped systems.</p>
+
+    <aside class="labcard" aria-label="Live attack lab, first week">
+      <div class="lc-top"><span class="lc-dot"></span>live-attack-lab <span class="lc-tag">week 1</span></div>
+      <dl>
+        <div><dt>password guesses</dt><dd>411,000+</dd></div>
+        <div><dt>blocked probes</dt><dd>1.6M</dd></div>
+        <div><dt>bot commands logged</dt><dd>850,000+</dd></div>
+        <div><dt>malware samples</dt><dd>37</dd></div>
+      </dl>
+      <a href="honeypot.html">See what the bots tried</a>
+    </aside>
 
     <ul class="stats">
       <li><b>11</b><span>years in technology and security</span></li>
@@ -73,11 +86,11 @@
 
         <text class="lane" x="40" y="112">Teaching</text>
         <rect class="t" x="86" y="122" width="62" height="34" rx="4"/>
+        <text class="in small" x="117" y="143" text-anchor="middle">Hempstead</text>
         <rect class="t" x="156" y="122" width="342" height="34" rx="4"/>
         <text class="in" x="168" y="144">Academy Charter School · STEM teacher</text>
         <rect class="t" x="502" y="122" width="216" height="34" rx="4"/>
         <text class="in" x="514" y="144">Columbia boot camp</text>
-        <text class="note" x="86" y="172">Hempstead</text>
       </svg>
     </div>
   </figure>
@@ -87,7 +100,7 @@
 
 <section class="band" id="about">
   <div class="wrap two">
-    <h2>Security that works on paper and in practice.</h2>
+    <div><p class="eyebrow">About</p><h2>Security that works on paper and in practice.</h2></div>
     <div class="prose">
       <p>I help secure an engineering firm's commercial environment of over 2,000 devices: endpoints, email, cloud and incident response. I also led its move to Microsoft GCC High, run the awareness program, and serve as ISSO for its air-gapped systems and CUI environment.</p>
       <p>Before that I ran a school's network and security for six years while teaching full time, and I taught a cybersecurity boot camp for Columbia University for almost three years. That teaching shows up in my security work: I explain risk in plain language, write guidance people actually follow, and train staff so the controls hold.</p>
@@ -97,6 +110,7 @@
 
 <section class="band alt" id="security">
   <div class="wrap">
+    <p class="eyebrow">Experience</p>
     <h2>Security experience</h2>
     <ol class="roles">
       <li>
@@ -104,7 +118,9 @@
         <div><h3>Senior Cybersecurity Specialist and ISSO</h3><p class="org">Thornton Tomasetti</p>
         <p>My main job is securing the firm's commercial environment of over 2,000 devices with the security team: endpoint and email protection, cloud security, vulnerability management and incident response. I also led the move to Microsoft GCC High for controlled unclassified information (CUI), and I am the ISSO for the firm's air-gapped systems.</p>
 
-        <h4>Security operations: commercial environment of 2,000+ devices</h4>
+        <div class="areas">
+        <div class="area wide">
+          <h4>Security operations: commercial environment of 2,000+ devices</h4>
         <ul class="ticks">
           <li>Help secure the firm's commercial environment of over 2,000 devices: endpoint protection with CrowdStrike and Microsoft Defender, Intune, and vulnerability management with Tenable and Rapid7</li>
           <li>Monitor and investigate with Rapid7 SIEM, Microsoft Sentinel and Defender advanced hunting; handle phishing, business email compromise, compromised accounts, brute-force logins, malware, lost devices and supplier breaches</li>
@@ -113,8 +129,17 @@
           <li>Tabletop exercises, vendor risk reviews and insider threat program support</li>
           <li>Wrote PowerShell and Python scripts that automate audit and STIG checks, including a read-only tool for event and configuration review</li>
         </ul>
-
-        <h4>Microsoft GCC High and CUI protection</h4>
+        </div>
+        <div class="area wide isso">
+          <h4>ISSO: government-authorized air-gapped systems (NISP)</h4>
+        <ul class="ticks">
+          <li>ISSO for two standalone air-gapped systems under the NISP, authorized by a DCSA authorizing official; I carry them through the Risk Management Framework (RMF) and maintain their authority to operate (ATO) in eMASS. Reviews closed with only minor findings</li>
+          <li>Run continuous monitoring with the FSO: DoD STIG checklists with Evaluate-STIG, SCAP scans, audit log review, account management, configuration control, and media handling and sanitization</li>
+          <li>Prepare the evidence and documentation for each assessment and reauthorization</li>
+        </ul>
+        </div>
+        <div class="area">
+          <h4>Microsoft GCC High and CUI protection</h4>
         <ul class="ticks">
           <li>Led the move to Microsoft GCC High: migrated sensitive data and projects from the commercial tenant for about 200 users, helping the firm compete for government contracts</li>
           <li>Set up Purview sensitivity labels, data loss prevention, Conditional Access, MFA, email encryption, external sharing controls, insider risk management and audit logging</li>
@@ -122,25 +147,23 @@
           <li>Took the environment from no assessment to a submitted NIST 800-171 score in SPRS; CMMC Level 2 assessment now under way</li>
           <li>Administer Ask Sage, a generative AI platform built for government and CUI work, in the CUI environment</li>
         </ul>
-
-        <h4>Security awareness training</h4>
+        </div>
+        <div class="area">
+          <h4>Security awareness training</h4>
         <ul class="ticks">
           <li>Run the awareness program on KnowBe4 and Proofpoint: phishing simulations, annual and new-hire training, role-based training, a report-phish button, security tips, travel briefings, and training right after real incidents</li>
           <li>Created training on AI safety at work, phishing and email safety, handling CUI and export-controlled data, passwords and MFA, and executive briefings</li>
         </ul>
-
-        <h4>Policy</h4>
+        </div>
+        <div class="area wide">
+          <h4>Policy</h4>
         <ul class="ticks">
           <li>Wrote the incident response plan and policies for AI acceptable use, acceptable use, access control, media protection, and remote work and travel</li>
           <li>Answer customer security questionnaires</li>
-        </ul>
-
-        <h4>ISSO</h4>
-        <ul class="ticks">
-          <li>ISSO for two standalone air-gapped systems authorized by a government authorizing official under the NISP (DCSA); reviews closed with only minor findings</li>
-          <li>Working with the FSO on those systems: DoD STIG checklists with Evaluate-STIG, SCAP scans, audit log review, account management, configuration control, media procedures and sanitization, continuous monitoring and assessment prep</li>
           <li>Wrote the system security plan, templates and procedures for the CUI environment</li>
-        </ul></div>
+        </ul>
+        </div>
+        </div></div>
       </li>
       <li>
         <p class="when">2015 to 2021</p>
@@ -167,6 +190,7 @@
 
 <section class="band" id="skills">
   <div class="wrap">
+    <p class="eyebrow">Capabilities</p>
     <h2>What I do</h2>
     <ul class="topics">
       <li><h3>Cloud security and CUI</h3><p>Microsoft GCC High, Entra ID, Purview, Intune, Defender. Labels, DLP, Conditional Access, export-controlled (ITAR) data.</p></li>
@@ -182,11 +206,27 @@
       <p>I run an internet-facing honeypot, a decoy server that records real attacks as they happen. It shows which passwords bots try, which devices they target and what malware they try to install. In its first week it logged over 400,000 password guesses and kept 37 malware samples. I use it to keep my threat knowledge current and to build realistic training examples.</p>
       <p><a href="honeypot.html"><b>Read what the first week caught</b></a></p>
     </div>
+    <figure class="feed" aria-label="Sample of real attacks my honeypot recorded on 6 December 2026">
+      <div class="feed-top"><span class="lc-dot"></span>attack-feed <span class="feed-day">6 Dec 2026 · replay</span></div>
+      <ol class="feed-lines">
+        <li class="ok"><time>00:07</time><span class="cc">PK</span><span class="pr">SSH</span><span class="ev">login <code>root / 1234567890</code></span><span class="st">accepted*</span></li>
+        <li class="bad"><time>00:07</time><span class="cc">PK</span><span class="pr">SSH</span><span class="ev">ran a malware download script, 10 times</span><span class="st">download</span></li>
+        <li class="ok"><time>01:09</time><span class="cc">CN</span><span class="pr">TELNET</span><span class="ev">login <code>root / pass</code>, about 1,900 times</span><span class="st">accepted*</span></li>
+        <li class="bad"><time>01:09</time><span class="cc">CN</span><span class="pr">TELNET</span><span class="ev">dropped a 137 KB program built for routers</span><span class="st">captured</span></li>
+        <li class="scan"><time>03:08</time><span class="cc">··</span><span class="pr">HTTP</span><span class="ev">D-Link router exploit with a malware link</span><span class="st">logged</span></li>
+        <li class="scan"><time>04:08</time><span class="cc">CN</span><span class="pr">TELNET</span><span class="ev">download of payload <code>i</code></span><span class="st">failed</span></li>
+        <li class="scan"><time>today</time><span class="cc">··</span><span class="pr">RDP</span><span class="ev">15,969 probes for Windows Remote Desktop</span><span class="st">blocked</span></li>
+        <li class="scan"><time>today</time><span class="cc">··</span><span class="pr">TELNET</span><span class="ev">103,809 probes on port 23</span><span class="st">blocked</span></li>
+      </ol>
+      <figcaption>Real events from one day on my honeypot (Eastern time), shown by country only; addresses removed. *The decoy accepts weak passwords on purpose, to see what bots do next.</figcaption>
+    </figure>
+
   </div>
 </section>
 
 <section class="band alt" id="teach">
   <div class="wrap">
+    <p class="eyebrow">Teaching</p>
     <h2>Teaching and training</h2>
     <p class="intro">I also teach cybersecurity, and I am open to adjunct and guest lecturer roles. I have taught for most of my working life: adult career changers online for a Columbia University boot camp, and middle school math, robotics and app development before that.</p>
 
@@ -262,6 +302,7 @@
 
 <section class="band contact" id="contact">
   <div class="wrap">
+    <p class="eyebrow">Contact</p>
     <h2>Let's talk security.</h2>
     <p>I am happy to talk about security authorization, CUI protection, awareness programs, speaking, or teaching a course.</p>
     <a class="button" href="https://www.linkedin.com/in/tayo-atoki-082bb6157">Message me on LinkedIn</a>
@@ -272,8 +313,21 @@
 </main>
 
 <footer class="wrap foot">
-  <p>Tayo Atoki · Lawrence Township, New Jersey</p>
+  <p>Tayo Atoki · New Jersey, USA</p>
 </footer>
 
+<script>
+/* Fade sections in as they scroll into view. Skipped for reduced motion; content shows without JavaScript. */
+(function(){
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var els = document.querySelectorAll('.band .wrap > *, .roles > li, .topics li, .area, .cred > div');
+  document.documentElement.classList.add('js-reveal');
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el){ el.classList.add('reveal'); io.observe(el); });
+  /* Safety net: never leave anything hidden */
+  setTimeout(function(){ els.forEach(function(el){ el.classList.add('in'); }); }, 4000);
+  addEventListener('beforeprint', function(){ els.forEach(function(el){ el.classList.add('in'); }); });
+})();
+</script>
 </body>
 </html>

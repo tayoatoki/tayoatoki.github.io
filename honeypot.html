@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a101c">
 <title>What my honeypot caught in its first week · Tayo Atoki</title>
 <meta name="description" content="Tayo Atoki's live attack lab: an internet-facing honeypot recorded over 400,000 password guesses and 37 malware samples in its first week. What the bots tried, and what defenders can learn.">
 <link rel="canonical" href="https://tayoatoki.github.io/honeypot.html">
@@ -12,25 +13,26 @@
 <meta property="og:url" content="https://tayoatoki.github.io/honeypot.html">
 <meta property="og:image" content="https://tayoatoki.github.io/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1f33'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23f2a541' text-anchor='middle'%3ETA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a101c'/%3E%3Ctext x='32' y='42' font-family='Inter,Arial,sans-serif' font-size='26' font-weight='700' fill='%233fb3ff' text-anchor='middle'%3ETA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<nav class="wrap nav">
+  <a class="mark" href="index.html">Tayo Atoki</a>
+  <div class="links">
+    <a href="index.html#security">Experience</a>
+    <a href="index.html#skills">What I do</a>
+    <a href="honeypot.html">Lab</a>
+    <a href="index.html#teach">Teaching</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+</nav>
+
 <header class="hero">
-  <nav class="wrap nav">
-    <a class="mark" href="index.html">Tayo Atoki</a>
-    <div class="links">
-      <a href="index.html#security">Experience</a>
-      <a href="index.html#skills">What I do</a>
-      <a href="honeypot.html">Lab</a>
-      <a href="index.html#teach">Teaching</a>
-      <a href="index.html#contact">Contact</a>
-    </div>
-  </nav>
   <div class="wrap hero-body">
     <p class="kicker">Live attack lab · December 2026</p>
     <h1>What my honeypot caught in its first week.</h1>
@@ -41,6 +43,22 @@
       <li><b>850,000+</b><span>commands typed by bots</span></li>
       <li><b>37</b><span>unique malware samples</span></li>
     </ul>
+  </div>
+  <div class="wrap feed-wrap">
+    <figure class="feed" aria-label="Sample of real attacks my honeypot recorded on 6 December 2026">
+      <div class="feed-top"><span class="lc-dot"></span>attack-feed <span class="feed-day">6 Dec 2026 · replay</span></div>
+      <ol class="feed-lines">
+        <li class="ok"><time>00:07</time><span class="cc">PK</span><span class="pr">SSH</span><span class="ev">login <code>root / 1234567890</code></span><span class="st">accepted*</span></li>
+        <li class="bad"><time>00:07</time><span class="cc">PK</span><span class="pr">SSH</span><span class="ev">ran a malware download script, 10 times</span><span class="st">download</span></li>
+        <li class="ok"><time>01:09</time><span class="cc">CN</span><span class="pr">TELNET</span><span class="ev">login <code>root / pass</code>, about 1,900 times</span><span class="st">accepted*</span></li>
+        <li class="bad"><time>01:09</time><span class="cc">CN</span><span class="pr">TELNET</span><span class="ev">dropped a 137 KB program built for routers</span><span class="st">captured</span></li>
+        <li class="scan"><time>03:08</time><span class="cc">··</span><span class="pr">HTTP</span><span class="ev">D-Link router exploit with a malware link</span><span class="st">logged</span></li>
+        <li class="scan"><time>04:08</time><span class="cc">CN</span><span class="pr">TELNET</span><span class="ev">download of payload <code>i</code></span><span class="st">failed</span></li>
+        <li class="scan"><time>today</time><span class="cc">··</span><span class="pr">RDP</span><span class="ev">15,969 probes for Windows Remote Desktop</span><span class="st">blocked</span></li>
+        <li class="scan"><time>today</time><span class="cc">··</span><span class="pr">TELNET</span><span class="ev">103,809 probes on port 23</span><span class="st">blocked</span></li>
+      </ol>
+      <figcaption>Real events from one day on my honeypot (Eastern time), shown by country only; addresses removed. *The decoy accepts weak passwords on purpose, to see what bots do next.</figcaption>
+    </figure>
   </div>
 </header>
 
@@ -104,7 +122,7 @@
 </main>
 
 <footer class="wrap foot">
-  <p>Tayo Atoki · Lawrence Township, New Jersey · <a href="index.html">Home</a> · <a href="https://github.com/tayoatoki">GitHub</a></p>
+  <p>Tayo Atoki · New Jersey, USA · <a href="index.html">Home</a> · <a href="https://github.com/tayoatoki">GitHub</a></p>
 </footer>
 
 </body>
