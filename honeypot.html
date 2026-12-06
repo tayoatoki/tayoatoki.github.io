@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What my honeypot caught in its first week · Tayo Atoki</title>
+<meta name="description" content="Tayo Atoki's live attack lab: an internet-facing honeypot recorded over 400,000 password guesses and 37 malware samples in its first week. What the bots tried, and what defenders can learn.">
+<link rel="canonical" href="https://tayoatoki.github.io/honeypot.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What my honeypot caught in its first week">
+<meta property="og:description" content="400,000+ password guesses, 37 malware samples, and what they teach about defending real devices.">
+<meta property="og:url" content="https://tayoatoki.github.io/honeypot.html">
+<meta property="og:image" content="https://tayoatoki.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1f33'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23f2a541' text-anchor='middle'%3ETA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav class="wrap nav">
+    <a class="mark" href="index.html">Tayo Atoki</a>
+    <div class="links">
+      <a href="index.html#security">Experience</a>
+      <a href="index.html#skills">What I do</a>
+      <a href="honeypot.html">Lab</a>
+      <a href="index.html#teach">Teaching</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </nav>
+  <div class="wrap hero-body">
+    <p class="kicker">Live attack lab · December 2026</p>
+    <h1>What my honeypot caught in its first week.</h1>
+    <p class="lead">On 29 November 2026 I put a decoy server on the open internet. It pretends to be an easy target: remote login, a home router, a company sign-in page and more. Nothing legitimate has a reason to touch it, so everything it records is an attack. Here is what the first week looked like.</p>
+    <ul class="stats">
+      <li><b>411,000+</b><span>password guesses</span></li>
+      <li><b>1.6 million</b><span>blocked probes</span></li>
+      <li><b>850,000+</b><span>commands typed by bots</span></li>
+      <li><b>37</b><span>unique malware samples</span></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<section class="band">
+  <div class="wrap two">
+    <h2>A handful of machines did most of the work.</h2>
+    <div class="prose">
+      <p>The numbers look like a siege, but they come from very few sources. On the busiest day, 4 December, the decoy logged 181,700 password guesses from just 234 addresses. A few infected machines on one network in Pakistan produced most of them, and one machine in China logged in thousands of times in a few hours with the same weak password.</p>
+      <p>None of this involved a person at a keyboard. These are bots: hijacked devices running a script that logs in, tries to download more malware, and moves on to the next address. One machine can look like a large attack. Counting distinct sources matters more than counting events.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>The passwords bots try</h2>
+    <p class="intro">The top guesses are factory defaults, not clever passwords. A few examples from single days:</p>
+    <ul class="topics">
+      <li><h3>root / password, root / 12345</h3><p>The most tried pairs on 2 and 4 December, over 10,000 times each in a day.</p></li>
+      <li><h3>root / xc3511</h3><p>A default password for a well-known brand of cheap security cameras. Tried 2,726 times on 5 December alone.</p></li>
+      <li><h3>supervisor / supervisor</h3><p>A default login on many routers and video recorders. Hundreds of tries a day.</p></li>
+    </ul>
+    <p class="intro">The lesson is old but still true: bots win by trying the password printed in the manual. Change default logins before a device ever goes online.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <h2>What they tried to install</h2>
+    <div class="prose">
+      <p>After logging in, most bots ran the same routine: look for any folder they could write to, test which download tools existed, then try to fetch a program built for the chips in routers and cameras. The decoy blocks those programs from running, but it keeps a copy.</p>
+      <p>In the first week it kept 37 unique samples. I checked their fingerprints (hashes only, nothing uploaded) against the MalwareBazaar threat intelligence database. 21 were already known: 15 were Mirai, the botnet that hijacks routers and cameras, 2 were Mozi, a router botnet, and 1 was Prometei, which mines cryptocurrency and steals passwords. Several Mirai samples had been reported by other researchers' honeypots the same week, so the same campaign was hitting other sensors too. The other 16 were not in the database at all.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>What defenders can take from it</h2>
+    <ul class="topics">
+      <li><h3>Remote login should not face the internet</h3><p>The most probed door by far was Telnet, an old unencrypted login service. Remote Desktop was next. Neither belongs on an open internet address.</p></li>
+      <li><h3>Defaults are the attack</h3><p>Nearly every successful login used a factory or trivial password. Unique passwords on every device stop this whole class of attack.</p></li>
+      <li><h3>Read the evidence behind the alert</h3><p>Some alerts overstated things: a "malware link" that turned out to be a proxy test, a scanner company's contact page. Analysts earn their keep by reading the raw request.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <h2>Why I run it</h2>
+    <div class="prose">
+      <p>It keeps my threat knowledge current, and it gives me real material to teach with. Students analyze actual passwords, commands and malware fingerprints from the past week instead of textbook examples. I have already turned one week of bot behavior into a lesson for young learners on how bots work and how a trap catches them.</p>
+      <p>The sensor reports to the SANS Internet Storm Center's DShield project, a community effort that collects attack data from volunteers around the world. Addresses, decoy details and live data stay private; this page only describes patterns.</p>
+      <p><a class="button" href="index.html#contact">Talk to me about it</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap foot">
+  <p>Tayo Atoki · Lawrence Township, New Jersey · <a href="index.html">Home</a> · <a href="https://github.com/tayoatoki">GitHub</a></p>
+</footer>
+
+</body>
+</html>
