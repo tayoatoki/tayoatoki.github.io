@@ -370,3 +370,44 @@ h2 { font-size: clamp(30px, 3.8vw, 46px); letter-spacing: -0.03em; font-weight: 
 /* Calmer accents, 6 Dec 2026 (Tayo agreed: solid blue instead of the blue-to-purple gradient and glowing badge) */
 .grad { background: none; color: var(--accent); -webkit-text-fill-color: currentColor; }
 .mark::before { background: var(--accent); box-shadow: none; }
+
+/* ---- Save as PDF, 6 Dec 2026 (Tayo: "print or save as pdf sounds like a good option") ---- */
+.print-head { display: none; }
+button.button { font: inherit; cursor: pointer; }
+.links .pdf-link { color: var(--accent); border: 1px solid rgba(63,179,255,.35); }
+@media print {
+  @page { size: letter; margin: 0.6in 0.65in; }
+  html { font-size: 10pt; }
+  body { font-size: 10pt; line-height: 1.45; }
+  *, *::before, *::after {
+    background: transparent !important; color: #111 !important; -webkit-text-fill-color: currentColor !important;
+    box-shadow: none !important; text-shadow: none !important; animation: none !important; transition: none !important;
+  }
+  .nav, .labcard, .tracks, .feed, .lab, .contact, .stats, .kicker, .eyebrow, .print-hide,
+  #about, #teach h3.sub, #teach .topics { display: none !important; }
+  .print-head { display: block; font-size: 10pt; line-height: 1.5; border-bottom: 1.5px solid #0a66c2; padding: 0 0 8px; margin: 0 0 14px; }
+  .print-head b { font-size: 20pt; display: block; letter-spacing: -0.02em; margin-bottom: 2px; }
+  .hero, .band { padding: 0 !important; margin: 0 0 12px !important; border: 0 !important; min-height: 0 !important; }
+  .hero-body { padding: 0 !important; display: block !important; }
+  .wrap { max-width: none !important; padding: 0 !important; }
+  .hero h1 { font-size: 14pt !important; max-width: none; margin: 0 0 4px; }
+  .lead, .intro { font-size: 10pt !important; max-width: none !important; margin: 0 0 6px !important; }
+  h2 { font-size: 13pt !important; margin: 10px 0 6px !important; border-bottom: 1px solid #ccc; padding-bottom: 2px; color: #0a66c2 !important; }
+  h3 { font-size: 10.5pt !important; margin: 6px 0 2px !important; }
+  h4 { font-size: 9.5pt !important; }
+  p, li { font-size: 9.5pt !important; max-width: none !important; }
+  .area, .topics li, .cred > div { break-inside: avoid; page-break-inside: avoid; border: 0 !important; border-left: 2px solid #cfd8e3 !important; border-radius: 0 !important; padding: 2px 0 2px 10px !important; margin: 0 0 8px !important; }
+  .roles > li { display: grid !important; grid-template-columns: 1.05in 1fr !important; gap: 0 12px !important; padding: 8px 0 !important; margin: 0 !important; break-inside: auto; }
+  .roles .when { font-size: 9pt !important; margin: 2px 0 0 !important; }
+  .area h4 { margin: 0 0 2px !important; font-size: 8.5pt !important; }
+  ul li { margin: 0 0 1px !important; }
+  .topics li h3 { margin-top: 0 !important; }
+  .topics, .ticks, .roles, .cred { margin-top: 4px !important; }
+  h3.sub, #teach h3 { margin-top: 10px !important; }
+  .cred { display: grid !important; grid-template-columns: 1fr 1fr; gap: 4px 16px !important; }
+  .cred h2 { font-size: 10.5pt !important; letter-spacing: 0.04em; }
+  h2, h3, h4 { break-after: avoid; page-break-after: avoid; }
+  .topics { display: grid !important; grid-template-columns: 1fr 1fr 1fr; gap: 6px !important; }
+  a { text-decoration: none; }
+  .foot { display: none; }
+}
