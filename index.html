@@ -124,10 +124,23 @@
         <ul class="ticks">
           <li>Help secure the firm's commercial environment of over 2,000 devices: endpoint protection with CrowdStrike and Microsoft Defender, Intune, and vulnerability management with Tenable and Rapid7</li>
           <li>Monitor and investigate with Rapid7 SIEM, Microsoft Sentinel and Defender advanced hunting; handle phishing, business email compromise, compromised accounts, brute-force logins, malware, lost devices and supplier breaches</li>
-          <li>Stopped a spreading Excel macro virus (Laroux): traced the infected workbooks, cleaned and contained them, found the source, and blocked macros by policy so it could not return</li>
-          <li>Email security with the Proofpoint gateway and Tessian, brand protection with ZeroFox, and breached-credential monitoring with KnowBe4</li>
+          <li>Rolled out the Proofpoint email gateway to all staff worldwide; also run Tessian email protection, ZeroFox threat intelligence and brand protection, and KnowBe4 breached-credential monitoring</li>
+          <li>Write custom detections and hunt threats in CrowdStrike and Defender; mapped data sources across the security tools into one dashboard</li>
+          <li>Led a patch management vendor evaluation scoped for about 2,000 endpoints and a comparison of three compliance platforms</li>
           <li>Tabletop exercises, vendor risk reviews and insider threat program support</li>
           <li>Wrote PowerShell and Python scripts that automate audit and STIG checks, including a read-only tool for event and configuration review</li>
+          <li>Automated the routine: triage workflows for phishing, foreign sign-ins and departing staff; a threat-hunting query runner that saves results to the case; a weak and reused password audit; a threat-intelligence data pull; and an AI agent that helps investigate foreign sign-in alerts</li>
+        </ul>
+        </div>
+        <div class="area wide">
+          <h4>Selected incidents I led</h4>
+        <ul class="ticks">
+          <li><b>Macro virus outbreak.</b> An Excel macro virus (Laroux) spread across file shares and laptops. I traced the re-infection to a workbook shared company-wide from cloud storage, wrote scan and clean-up scripts that cleaned 333 files, logged the 99 that could not be cleaned for their owners, and blocked macros by policy so it could not return</li>
+          <li><b>Fake CAPTCHA malware.</b> Reopened an alert on two laptops that had been closed as benign, mapped the attack, removed it with a script I wrote, and turned the case into company-wide training</li>
+          <li><b>Month-long password-guessing campaign.</b> A slow, daily attack from more than 2,000 addresses against over 1,500 staff accounts, with no successful sign-ins. I kept the detection that caught it from being switched off</li>
+          <li><b>Compromised supplier websites.</b> Decoded malicious code injected by a supplier's site, found five more sites using the same setup, and covered all six with one block</li>
+          <li><b>Device code phishing.</b> A user approved a fraudulent sign-in prompt; Conditional Access stopped the attacker at device registration and I revoked the sessions</li>
+          <li><b>One alert, company-wide sweep.</b> Followed a single alert on an unapproved automation tool to five more users in four more offices</li>
         </ul>
         </div>
         <div class="area wide isso">
@@ -135,7 +148,7 @@
         <ul class="ticks">
           <li>ISSO for two standalone air-gapped systems under the NISP, authorized by a DCSA authorizing official; I carry them through the Risk Management Framework (RMF) and maintain their authority to operate (ATO) in eMASS. Reviews closed with only minor findings</li>
           <li>Run continuous monitoring with the FSO: DoD STIG checklists with Evaluate-STIG, SCAP scans, audit log review, account management, configuration control, and media handling and sanitization</li>
-          <li>Prepare the evidence and documentation for each assessment and reauthorization</li>
+          <li>Prepare the evidence and documentation for each assessment and reauthorization, and keep each system's SSP and POA&amp;M current in eMASS</li>
         </ul>
         </div>
         <div class="area">
@@ -144,23 +157,28 @@
           <li>Led the move to Microsoft GCC High: migrated sensitive data and projects from the commercial tenant for about 200 users, helping the firm compete for government contracts</li>
           <li>Set up Purview sensitivity labels, data loss prevention, Conditional Access, MFA, email encryption, external sharing controls, insider risk management and audit logging</li>
           <li>Manage 60 devices in Intune, protected by Defender for Endpoint, Defender for Office 365 and Defender for Cloud Apps</li>
-          <li>Took the environment from no assessment to a submitted NIST 800-171 score in SPRS; CMMC Level 2 assessment now under way</li>
-          <li>Administer Ask Sage, a generative AI platform built for government and CUI work, in the CUI environment</li>
+          <li>Led the CUI environment to its authority to operate (ATO) in November 2024, which lets the firm bid for and hold contracts that require CUI protection</li>
+          <li>Ran the NIST 800-171 self-assessment behind the firm's SPRS score and revised the system security plan; CMMC Level 2 assessment now under way</li>
+          <li>Built the responsibility matrix for outside service providers, mandatory CUI training with signed acknowledgements, and secure government-cloud meetings with partner firms</li>
+          <li>Help administer Ask Sage, a generative AI platform built for government and CUI work, in the CUI environment</li>
         </ul>
         </div>
         <div class="area">
           <h4>Security awareness training</h4>
         <ul class="ticks">
-          <li>Run the awareness program on KnowBe4 and Proofpoint: phishing simulations, annual and new-hire training, role-based training, a report-phish button, security tips, travel briefings, and training right after real incidents</li>
+          <li>Co-lead the awareness program on KnowBe4 and Proofpoint, with training completion at 88 percent across about 2,300 assignments: phishing simulations, annual and new-hire training, role-based training, a report-phish button, security tips, travel briefings, and training right after real incidents</li>
+          <li>Wrote the 12-month awareness plan, approved by both co-CEOs, a security guide for new staff, and intranet posts on phishing, reporting and email fraud</li>
           <li>Created training on AI safety at work, phishing and email safety, handling CUI and export-controlled data, passwords and MFA, and executive briefings</li>
         </ul>
         </div>
         <div class="area wide">
-          <h4>Policy</h4>
+          <h4>Policy and audit readiness</h4>
         <ul class="ticks">
-          <li>Wrote the incident response plan and policies for AI acceptable use, acceptable use, access control, media protection, and remote work and travel</li>
-          <li>Answer customer security questionnaires</li>
-          <li>Wrote the system security plan, templates and procedures for the CUI environment</li>
+          <li>Wrote the company-wide information security policy and its supporting documents, the supplier security procedure, the CUI policy set mapped to NIST 800-171, and the incident response plan for the CUI environment</li>
+          <li>Also wrote policies for AI acceptable use, acceptable use, access control, media protection, and remote work and travel</li>
+          <li>Answer customer security questionnaires and cyber-insurer reviews, review new vendors, and built an AI tool that drafts evidence-backed questionnaire answers</li>
+          <li>Write and maintain system security plans (SSPs) and plans of action and milestones (POA&amp;Ms), with templates and procedures, for the CUI environment and the air-gapped systems</li>
+          <li>Keep the firm audit-ready: gather evidence, map it to controls, and track audit work and findings in AuditBoard</li>
         </ul>
         </div>
         </div></div>
@@ -195,7 +213,7 @@
     <ul class="topics">
       <li><h3>Cloud security and CUI</h3><p>Microsoft GCC High, Entra ID, Purview, Intune, Defender. Labels, DLP, Conditional Access, export-controlled (ITAR) data.</p></li>
       <li><h3>Security operations</h3><p>CrowdStrike, Microsoft Defender XDR and advanced hunting, Rapid7 SIEM, Microsoft Sentinel. Incident response and threat hunting with MITRE ATT&amp;CK.</p></li>
-      <li><h3>Compliance</h3><p>NIST 800-171, CMMC Level 2, DFARS 7012, SPRS, NIST 800-53, DoD STIGs, eMASS, AuditBoard, ServiceNow.</p></li>
+      <li><h3>Compliance</h3><p>NIST 800-171, CMMC Level 2, DFARS 7012, SPRS, NIST 800-53, DoD STIGs. Audit readiness, policy writing, SSPs and POA&amp;Ms. AuditBoard, eMASS, ServiceNow.</p></li>
       <li><h3>Email and brand protection</h3><p>Proofpoint gateway and Tessian, Mimecast, ZeroFox, KnowBe4 breached-credential monitoring. Phishing analysis and takedowns.</p></li>
       <li><h3>Vulnerability management and scripting</h3><p>Tenable Nessus, Rapid7 InsightVM, Black Duck. PowerShell and Python to automate checks.</p></li>
       <li><h3>Awareness and AI security</h3><p>KnowBe4 and Proofpoint programs, Ask Sage administration for CUI, AI acceptable use policy and training, NIST AI RMF.</p></li>
@@ -276,6 +294,10 @@
         <li><b>CRISC</b>, Certified in Risk and Information Systems Control</li>
         <li><b>CEH</b>, Certified Ethical Hacker</li>
         <li><b>CompTIA Security+</b> and <b>ITIL</b></li>
+      </ul>
+      <h2 style="margin-top:28px">Recognition</h2>
+      <ul class="plain">
+        <li>IT award for mentoring junior colleagues and security team leadership, 2024</li>
       </ul>
     </div>
     <div>
