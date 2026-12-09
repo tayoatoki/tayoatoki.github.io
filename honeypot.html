@@ -99,17 +99,29 @@
 </section>
 
 <section class="band alt">
+  <div class="wrap two">
+    <h2>Update, 9 December: stolen secrets come back</h2>
+    <div class="prose">
+      <p>The fake company sign-in page leaves a settings file exposed on purpose, holding passwords that work nowhere. Any use of them is a tripwire. Over 7 and 8 December, the visitors who had copied that file came back and tried those passwords 7 times, between five and seven days after taking them, including against remote login. Every attempt failed. The lesson for real systems: a leaked secret can sit quietly for a week before someone uses it, so change every password in an exposed file straight away, even if nothing has happened yet.</p>
+      <p>The router and camera botnets kept coming every night, mostly logging in with factory passwords from the 2016 Mirai list. By 9 December the decoy had kept 53 unique malware samples. 25 are known to MalwareBazaar: 14 Mirai, 4 Mozi, 1 Prometei and 6 known but unnamed. The other 28 are not in the database yet.</p>
+      <p>Something new to watch: a few dozen probes looking for servers that connect AI tools to company data, and requests for an AI tool's saved credentials. Attackers are already checking for the plumbing of AI assistants.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
   <div class="wrap">
     <h2>What defenders can take from it</h2>
     <ul class="topics">
       <li><h3>Remote login should not face the internet</h3><p>The most probed door by far was Telnet, an old unencrypted login service. Remote Desktop was next. Neither belongs on an open internet address.</p></li>
       <li><h3>Defaults are the attack</h3><p>Nearly every successful login used a factory or trivial password. Unique passwords on every device stop this whole class of attack.</p></li>
+      <li><h3>Treat a leak as used</h3><p>Stolen passwords came back days later. Rotate every secret in an exposed file at once, and plant fake ones where attackers look so that theft raises an alarm.</p></li>
       <li><h3>Read the evidence behind the alert</h3><p>Some alerts overstated things: a "malware link" that turned out to be a proxy test, a scanner company's contact page. Analysts earn their keep by reading the raw request.</p></li>
     </ul>
   </div>
 </section>
 
-<section class="band">
+<section class="band alt">
   <div class="wrap two">
     <h2>Why I run it</h2>
     <div class="prose">
