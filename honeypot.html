@@ -115,7 +115,26 @@
   </div>
 </section>
 
-<section class="band alt">
+<section class="band alt" id="files">
+  <div class="wrap">
+    <p class="eyebrow">The catch</p>
+    <h2>The malware, by the names it arrived under</h2>
+    <p class="intro">These are the real file names the bots used, from 1 to 13 December. The files stay locked on the server and are never run, and no download addresses are shown. By 10 December the collector held 53 pieces of malware. Checked against MalwareBazaar, 15 were Mirai, 4 were Mozi and 2 were Prometei; most of the rest were short scripts nobody else has reported yet.</p>
+    <ul class="files">
+      <li><code>i</code><p>By far the most common name. Router and camera bots log in, then tell the device to download a file called just "i" and run it. The copies caught under this name were <b>Mozi</b>, a router worm whose makers shut it down in 2023 but which infected devices still spread, and the commands around it match <b>Mirai</b>-style bots.</p></li>
+      <li><code>wget.sh</code><p>Hidden inside a router password. The "password" typed into the fake router page was really a command to download this script and run it, a classic attack on router admin pages.</p></li>
+      <li><code>jaws</code><p>13 December. Came through the fake company sign-in portal, not a password: a web request tried to make the server fetch a script called "jaws" plus builds for PC and router chips. All three were new to the lab.</p></li>
+      <li><code>sshd</code><p>1 December. A program named after the real SSH server, hidden in a folder whose name starts with a dot, started so it keeps running after the attacker logs off, and handed a long list of addresses to attack next. Naming malware after a real service is a common way to avoid notice.</p></li>
+      <li><code>kla.sh</code> <code>net.x86</code> <code>net.x86_64</code><p>2 and 12 December. A download script and two bot programs for ordinary PCs and servers. No family name in the database yet.</p></li>
+      <li><code>kaf.sh</code><p>3 December. A script that fetched two programs named as bots, for 64-bit and 32-bit Linux servers. Family unknown.</p></li>
+      <li><code>smhfatty.sh</code> <code>deathstar</code><p>2 December. The script first looks at what is already running on the machine, then pulls programs called "deathstar". One labelled 64-bit is really 32-bit. Family not identified.</p></li>
+      <li><code>filter</code><p>Not malware. A 26-byte test file that only prints "xxxxxx". Bots write it, run it and delete it to check they are on a real computer and not a trap.</p></li>
+    </ul>
+    <p class="intro">Two named families arrived without a telling file name. A full <b>Mirai</b> toolkit came through the fake fiber router on 9 December: it carries versions for every kind of chip, kills rival malware already on the device and restarts itself on every boot. <b>Prometei</b>, which mines the Monero cryptocurrency and steals passwords to spread, was copied straight onto the server the same day.</p>
+  </div>
+</section>
+
+<section class="band">
   <div class="wrap two">
     <h2>Update, 9 December: stolen secrets come back</h2>
     <div class="prose">
@@ -133,7 +152,7 @@
   </div>
 </section>
 
-<section class="band">
+<section class="band alt">
   <div class="wrap">
     <h2>What defenders can take from it</h2>
     <ul class="topics">
@@ -145,7 +164,7 @@
   </div>
 </section>
 
-<section class="band alt">
+<section class="band">
   <div class="wrap two">
     <h2>Why I run it</h2>
     <div class="prose">
