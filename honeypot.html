@@ -123,6 +123,13 @@
       <p>The router and camera botnets kept coming every night, mostly logging in with factory passwords from the 2016 Mirai list. By 9 December the decoy had kept 53 unique malware samples. 25 are known to MalwareBazaar: 14 Mirai, 4 Mozi, 1 Prometei and 6 known but unnamed. The other 28 are not in the database yet.</p>
       <p>Something new to watch: a few dozen probes looking for servers that connect AI tools to company data, and requests for an AI tool's saved credentials. Attackers are already checking for the plumbing of AI assistants.</p>
     </div>
+
+    <h2>Update, 13 December: a scanner calling itself "nemesiis"</h2>
+    <div class="prose">
+      <p>From 10 to 12 December a new kind of visitor showed up. A tool that names itself "nemesiis" (one version calls itself nemesiis-go) sent hundreds of web requests with snippets of Microsoft .NET program code hidden inside the web address itself. The code tries to make the server print the word "NEMESI...", a simple way to check whether a server will run code an attacker slips into a link.</p>
+      <p>It aimed at the sign-in pages companies expose for remote work: Outlook webmail (Microsoft Exchange), Remote Desktop on the web, and Citrix gateways. Probes of remote-access gateways rose in the same days: Citrix to several times its usual level, plus more checks on Ivanti and SonicWall devices. Some of that rise is probably the same scanner.</p>
+      <p>What it is not, as far as the evidence goes: I found no public threat report that names this tool, the vulnerability label it carries looks made up by its author, and nothing shows it worked against a real system. The lesson stands anyway: anyone running Exchange, Remote Desktop Web or Citrix on the internet is being tested daily, so keep them patched, behind MFA, and watched.</p>
+    </div>
   </div>
 </section>
 
