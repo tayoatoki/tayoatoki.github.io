@@ -411,3 +411,13 @@ button.button { font: inherit; cursor: pointer; }
   a { text-decoration: none; }
   .foot { display: none; }
 }
+
+/* Lab decoy list (13 Dec 2026) */
+.decoys { list-style: none; padding: 0; margin: 22px 0 6px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.decoys li { padding: 14px 16px; border: 1px solid var(--night-line); border-radius: 10px; background: rgba(255,255,255,.03); min-width: 0; }
+.decoys li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.decoys b { display: block; color: #fff; font-size: 15px; font-weight: 600; }
+.decoys span { display: block; font: 500 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 3px 0 6px; }
+.lab .decoys p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--on-night-2); }
+.topics .dtype { font: 500 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent-ink); margin: 6px 0 0; }
+@media (max-width: 700px) { .decoys { grid-template-columns: minmax(0, 1fr); } }

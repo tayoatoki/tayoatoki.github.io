@@ -65,6 +65,23 @@
 
 <main>
 
+<section class="band alt" id="decoys">
+  <div class="wrap">
+    <p class="eyebrow">The setup</p>
+    <h2>The decoys, and what each one is for</h2>
+    <p class="intro">Each decoy pretends to be a different kind of easy target, so the lab shows not just how much attack traffic there is but what attackers go after. The internet-facing decoys run on their own server with no route to my home or work, and report what they see to the SANS Internet Storm Center's DShield project.</p>
+    <ul class="topics">
+      <li><h3>Remote login</h3><p class="dtype">SSH and Telnet</p><p>Poses as a weak Linux server that accepts common passwords. It records every password bots guess and every command they type once they think they are in, and it is tuned to pass the checks bots run to spot a honeypot.</p></li>
+      <li><h3>Home fiber router</h3><p class="dtype">router admin page</p><p>Poses as an internet provider's router login. It catches the worms that hijack home routers and cameras (Mirai, Mozi) and newer router exploits.</p></li>
+      <li><h3>Company sign-in portal</h3><p class="dtype">web login</p><p>Poses as an employee login page that leaks a settings file. It catches password-stuffing and web attacks, and the fake secrets planted in it show whether stolen credentials get reused.</p></li>
+      <li><h3>Windows Remote Desktop</h3><p class="dtype">RDP</p><p>Measures password guessing against Windows logins, a common way in for ransomware gangs.</p></li>
+      <li><h3>Open database</h3><p class="dtype">Redis</p><p>Poses as an unprotected database left on the internet. It catches bots that plant scheduled tasks or instructions in exposed databases.</p></li>
+      <li><h3>Malware collector</h3><p class="dtype">locked storage</p><p>Keeps every file the bots try to download, locked away and never run. Each file's fingerprint is checked every week against MalwareBazaar, a public malware database.</p></li>
+      <li><h3>Home-network tripwire</h3><p class="dtype">internal decoy</p><p>A fake storage box inside my own home network. Nothing legitimate ever touches it, so any touch is an alarm that a device inside has been compromised.</p></li>
+    </ul>
+  </div>
+</section>
+
 <section class="band">
   <div class="wrap two">
     <h2>A handful of machines did most of the work.</h2>
@@ -135,7 +152,7 @@
 </main>
 
 <footer class="wrap foot">
-  <p>Tayo Atoki · New Jersey, USA · <a href="index.html">Home</a> · <a href="https://github.com/tayoatoki">GitHub</a></p>
+  <p>Tayo Atoki · Between New Jersey and New York City · <a href="index.html">Home</a> · <a href="https://github.com/tayoatoki">GitHub</a></p>
 </footer>
 
 </body>

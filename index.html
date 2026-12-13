@@ -35,7 +35,7 @@
 </nav>
 
 <header class="hero">
-  <div class="print-head"><b>Tayo Atoki</b>Senior Cybersecurity Specialist and ISSO · New Jersey, USA<br>tayoatoki.github.io · linkedin.com/in/tayo-atoki-082bb6157 · github.com/tayoatoki</div>
+  <div class="print-head"><b>Tayo Atoki</b>Senior Cybersecurity Specialist and ISSO · New Jersey and New York City<br>tayoatoki.github.io · linkedin.com/in/tayo-atoki-082bb6157 · github.com/tayoatoki</div>
 
   <div class="wrap hero-body" id="top">
     <p class="kicker">Senior Cybersecurity Specialist and ISSO</p>
@@ -221,8 +221,18 @@
 
     <div class="lab">
       <h3>Current research: a live attack lab</h3>
-      <p>I run an internet-facing honeypot, a decoy server that records real attacks as they happen. It shows which passwords bots try, which devices they target and what malware they try to install. In its first week it logged over 400,000 password guesses and kept 37 malware samples; by 9 December it had kept 53, and attackers had come back to try fake passwords they stole days earlier. I use it to keep my threat knowledge current and to build realistic training examples.</p>
-      <p><a href="honeypot.html"><b>Read what the first week caught</b></a></p>
+      <p>Since 29 November 2026 I have run a set of decoys, each built to look like a different easy target. Nothing legitimate has a reason to touch them, so everything they record is an attack. The internet-facing decoys sit on their own server with no route to my home or work, and they share what they see with the SANS Internet Storm Center's DShield project. By 10 December they had logged over 472,000 password guesses from about 138 countries and caught 53 pieces of malware, and attackers had come back to try fake passwords they stole days earlier.</p>
+      <ul class="decoys">
+        <li><b>Remote login</b><span>SSH and Telnet</span><p>Poses as a weak Linux server that accepts common passwords. It records every password bots guess and every command they type once they think they are in, and it is tuned to pass the checks bots run to spot a honeypot.</p></li>
+        <li><b>Home fiber router</b><span>router admin page</span><p>Poses as an internet provider's router login. It catches the worms that hijack home routers and cameras (Mirai, Mozi) and newer router exploits.</p></li>
+        <li><b>Company sign-in portal</b><span>web login</span><p>Poses as an employee login page that leaks a settings file. It catches password-stuffing and web attacks, and the fake secrets planted in it show whether stolen credentials get reused.</p></li>
+        <li><b>Windows Remote Desktop</b><span>RDP</span><p>Measures password guessing against Windows logins, a common way in for ransomware gangs.</p></li>
+        <li><b>Open database</b><span>Redis</span><p>Poses as an unprotected database left on the internet. It catches bots that plant scheduled tasks or instructions in exposed databases.</p></li>
+        <li><b>Malware collector</b><span>locked storage</span><p>Keeps every file the bots try to download, locked away and never run. Each file's fingerprint is checked every week against MalwareBazaar, a public malware database.</p></li>
+        <li><b>Home-network tripwire</b><span>internal decoy</span><p>A fake storage box inside my own home network. Nothing legitimate ever touches it, so any touch is an alarm that a device inside has been compromised.</p></li>
+      </ul>
+      <p>I use it to keep my threat knowledge current and to build realistic training examples from real attacks.</p>
+      <p><a href="honeypot.html"><b>See what each decoy caught</b></a></p>
     </div>
     <figure class="feed" aria-label="Sample of real attacks my honeypot recorded on 11 December 2026">
       <div class="feed-top"><span class="lc-dot"></span>attack-feed <span class="feed-day">11 Dec 2026 · replay</span></div>
@@ -338,7 +348,7 @@
 </main>
 
 <footer class="wrap foot">
-  <p>Tayo Atoki · New Jersey, USA</p>
+  <p>Tayo Atoki · Between New Jersey and New York City · open to roles in both</p>
 </footer>
 
 <script>
