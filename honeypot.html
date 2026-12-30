@@ -45,18 +45,18 @@
     </ul>
   </div>
   <div class="wrap feed-wrap">
-    <figure class="feed" aria-label="Sample of real attacks my honeypot recorded on 26 December 2026">
-      <div class="feed-top"><span class="lc-dot"></span>attack-feed <span class="feed-day">26 Dec 2026 · replay</span></div>
+    <figure class="feed" aria-label="Sample of real attacks my honeypot recorded on 29 December 2026">
+      <div class="feed-top"><span class="lc-dot"></span>attack-feed <span class="feed-day">29 Dec 2026 · replay</span></div>
       <ol class="feed-lines">
-        <li class="bad"><time>00:09</time><span class="cc">PK</span><span class="pr">TELNET</span><span class="ev">Automated break-in bots tried to make the decoy computer download malicious software</span><span class="st">download</span></li>
-        <li class="bad"><time>01:08</time><span class="cc">PK</span><span class="pr">TELNET</span><span class="ev">Automated break-in programs tried to make the decoy device download and run harmful software</span><span class="st">download</span></li>
-        <li class="bad"><time>02:08</time><span class="cc">DE</span><span class="pr">TELNET</span><span class="ev">A stolen fake password was reused, and bots tried to install malware on the decoy machine</span><span class="st">download</span></li>
-        <li class="scan"><time>03:09</time><span class="cc">··</span><span class="pr">TELNET</span><span class="ev">Automated bots tried to make the decoy device download malware, and every attempt failed</span><span class="st">failed</span></li>
-        <li class="ok"><time>day</time><span class="cc">··</span><span class="pr">LOGIN</span><span class="ev">login <code>root / 1234567890</code>, 13,438 tries</span><span class="st">top guess</span></li>
-        <li class="ok"><time>day</time><span class="cc">··</span><span class="pr">LOGIN</span><span class="ev">login <code>root / Zte521</code>, 7,654 tries</span><span class="st">top guess</span></li>
-        <li class="scan"><time>day</time><span class="cc">··</span><span class="pr">TELNET</span><span class="ev">380,485 probes for Telnet remote login (port 23)</span><span class="st">blocked</span></li>
-        <li class="scan"><time>day</time><span class="cc">··</span><span class="pr">RDP</span><span class="ev">9,097 probes for Windows Remote Desktop (port 3389)</span><span class="st">blocked</span></li>
-        <li class="bad"><time>day</time><span class="cc">··</span><span class="pr">MALWARE</span><span class="ev">9 new malware samples captured and stored inert</span><span class="st">captured</span></li>
+        <li class="scan"><time>00:07</time><span class="cc">DE</span><span class="pr">TELNET</span><span class="ev">Automated break-in robots hammered the decoy, and one reused a planted fake password</span><span class="st">logged</span></li>
+        <li class="bad"><time>01:09</time><span class="cc">··</span><span class="pr">TELNET</span><span class="ev">Automated attackers tried to plant malicious software on the decoy device</span><span class="st">download</span></li>
+        <li class="bad"><time>02:08</time><span class="cc">··</span><span class="pr">TELNET</span><span class="ev">Automated break-in programs tried to make the decoy computer download harmful software</span><span class="st">download</span></li>
+        <li class="bad"><time>03:09</time><span class="cc">··</span><span class="pr">TELNET</span><span class="ev">Automated break-in bots tried to make the decoy download malicious software</span><span class="st">download</span></li>
+        <li class="ok"><time>day</time><span class="cc">··</span><span class="pr">LOGIN</span><span class="ev">login <code>root / 12345678</code>, 11,471 tries</span><span class="st">top guess</span></li>
+        <li class="ok"><time>day</time><span class="cc">··</span><span class="pr">LOGIN</span><span class="ev">login <code>root / / (blank)</code>, 4,301 tries</span><span class="st">top guess</span></li>
+        <li class="scan"><time>day</time><span class="cc">··</span><span class="pr">TELNET</span><span class="ev">256,825 probes for Telnet remote login (port 23)</span><span class="st">blocked</span></li>
+        <li class="scan"><time>day</time><span class="cc">··</span><span class="pr">?</span><span class="ev">16,031 probes for ? (port 13389)</span><span class="st">blocked</span></li>
+        <li class="bad"><time>day</time><span class="cc">··</span><span class="pr">MALWARE</span><span class="ev">15 new malware samples captured and stored inert</span><span class="st">captured</span></li>
       </ol>
       <figcaption>Real events from one day on my honeypot (Eastern time), shown by country only; addresses removed. *The decoy accepts weak passwords on purpose, to see what bots do next.</figcaption>
     </figure>
